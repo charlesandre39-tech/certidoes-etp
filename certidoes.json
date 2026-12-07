@@ -752,18 +752,6 @@
           }
         },
         {
-          "nome": "VALIDAÇÃO_SEFAZ",
-          "orgao": "—",
-          "vencimento": "2026-07-19",
-          "emissao": "2026-06-19",
-          "arquivo": "Validação_Sefaz 19-07-2026.pdf",
-          "vigencia_dias": 30,
-          "links": {
-            "emitir": "",
-            "comprovar": ""
-          }
-        },
-        {
           "nome": "CND FGTS",
           "orgao": "Caixa Econômica Federal",
           "vencimento": "2026-07-31",
@@ -1049,18 +1037,6 @@
           }
         },
         {
-          "nome": "VALIDAÇÃO_SEFAZ",
-          "orgao": "—",
-          "vencimento": "2026-08-02",
-          "emissao": "2026-07-03",
-          "arquivo": "Validação_Sefaz 02-08-2026.pdf",
-          "vigencia_dias": 30,
-          "links": {
-            "emitir": "",
-            "comprovar": ""
-          }
-        },
-        {
           "nome": "CND SEFAZ",
           "orgao": "Secretaria de Estado da Fazenda do Amazonas",
           "vencimento": "2026-09-01",
@@ -1208,5 +1184,5 @@
     }
   ],
   "atualizado": "2026-12-07",
-  "gerado_em": "07/12/2026 11:49"
+  "gerado_em": "07/12/2026 11:50"
 }
