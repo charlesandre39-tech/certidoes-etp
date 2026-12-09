@@ -15,6 +15,12 @@
           "links": {
             "emitir": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
             "comprovar": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+          },
+          "auto": {
+            "modo": "auto",
+            "status": "falha",
+            "mensagem": "API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email.",
+            "em": "08/12/2026 14:00"
           }
         },
         {
@@ -27,6 +33,12 @@
           "links": {
             "emitir": "https://www.tst.jus.br/certidao",
             "comprovar": "https://www.tst.jus.br/certidao"
+          },
+          "auto": {
+            "modo": "auto",
+            "status": "ok",
+            "mensagem": "",
+            "em": ""
           }
         },
         {
@@ -39,6 +51,9 @@
           "links": {
             "emitir": "https://sistemas.tjam.jus.br/certidaounica/#/home",
             "comprovar": "https://sistemas.tjam.jus.br/certidaounica/#/home"
+          },
+          "auto": {
+            "modo": "manual"
           }
         },
         {
@@ -51,6 +66,12 @@
           "links": {
             "emitir": "https://sistemas.sefaz.am.gov.br/GAE/mnt/dividaAtiva/certidaoNegativa/emitirCertidaoNegativaNaoContPortal.do",
             "comprovar": "https://online.sefaz.am.gov.br/CertidaoNegativa/vlCertidao.asp"
+          },
+          "auto": {
+            "modo": "auto",
+            "status": "ok",
+            "mensagem": "",
+            "em": ""
           }
         },
         {
@@ -63,6 +84,9 @@
           "links": {
             "emitir": "https://semefatende.manaus.am.gov.br/servicoJanela.php?servico=257",
             "comprovar": "https://semefatende.manaus.am.gov.br/servicoJanela.php?servico=1415"
+          },
+          "auto": {
+            "modo": "manual"
           }
         },
         {
@@ -75,6 +99,12 @@
           "links": {
             "emitir": "https://servicos.receitafederal.gov.br/servico/certidoes/#/home/cnpj",
             "comprovar": "https://servicos.receita.fazenda.gov.br/Servicos/certidao/certaut/NIAutentic.asp?origem=pj"
+          },
+          "auto": {
+            "modo": "auto",
+            "status": "ok",
+            "mensagem": "",
+            "em": ""
           }
         }
       ],
@@ -948,6 +978,12 @@
           "links": {
             "emitir": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
             "comprovar": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+          },
+          "auto": {
+            "modo": "auto",
+            "status": "falha",
+            "mensagem": "API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email.",
+            "em": "08/12/2026 14:00"
           }
         },
         {
@@ -960,6 +996,12 @@
           "links": {
             "emitir": "https://sistemas.sefaz.am.gov.br/GAE/mnt/dividaAtiva/certidaoNegativa/emitirCertidaoNegativaNaoContPortal.do",
             "comprovar": "https://online.sefaz.am.gov.br/CertidaoNegativa/vlCertidao.asp"
+          },
+          "auto": {
+            "modo": "auto",
+            "status": "ok",
+            "mensagem": "",
+            "em": ""
           }
         },
         {
@@ -972,6 +1014,9 @@
           "links": {
             "emitir": "https://sistemas.tjam.jus.br/certidaounica/#/home",
             "comprovar": "https://sistemas.tjam.jus.br/certidaounica/#/home"
+          },
+          "auto": {
+            "modo": "manual"
           }
         },
         {
@@ -984,6 +1029,12 @@
           "links": {
             "emitir": "https://www.tst.jus.br/certidao",
             "comprovar": "https://www.tst.jus.br/certidao"
+          },
+          "auto": {
+            "modo": "auto",
+            "status": "ok",
+            "mensagem": "",
+            "em": ""
           }
         },
         {
@@ -996,6 +1047,9 @@
           "links": {
             "emitir": "https://semefatende.manaus.am.gov.br/servicoJanela.php?servico=257",
             "comprovar": "https://semefatende.manaus.am.gov.br/servicoJanela.php?servico=1415"
+          },
+          "auto": {
+            "modo": "manual"
           }
         },
         {
@@ -1008,6 +1062,12 @@
           "links": {
             "emitir": "https://servicos.receitafederal.gov.br/servico/certidoes/#/home/cnpj",
             "comprovar": "https://servicos.receita.fazenda.gov.br/Servicos/certidao/certaut/NIAutentic.asp?origem=pj"
+          },
+          "auto": {
+            "modo": "auto",
+            "status": "ok",
+            "mensagem": "",
+            "em": ""
           }
         }
       ],
@@ -1183,6 +1243,6 @@
       ]
     }
   ],
-  "atualizado": "2026-12-08",
-  "gerado_em": "08/12/2026 14:00"
+  "atualizado": "2026-12-09",
+  "gerado_em": "09/12/2026 10:13"
 }

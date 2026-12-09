@@ -71,6 +71,8 @@
   .btn-emit:hover  { background: var(--border); color: var(--text); }
   .btn-check { border: 0.5px solid rgba(96,200,240,0.4); background: transparent; color: var(--blue); }
   .btn-check:hover { background: var(--blue-bg); }
+  .btn-auto { font-family: 'DM Mono', monospace; font-size: 11px; padding: 5px 10px; border-radius: 6px; display: flex; align-items: center; gap: 4px; white-space: nowrap; cursor: help; border: 0.5px solid rgba(200,240,96,0.45); background: rgba(200,240,96,0.06); color: var(--accent); }
+  .auto-falha { font-family: 'DM Mono', monospace; font-size: 10px; color: var(--orange); margin-top: 4px; cursor: help; }
 
 
   .cnpj-bar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 1.25rem; font-family: 'DM Mono', monospace; font-size: 13px; }
@@ -467,7 +469,18 @@ function renderEmpresa(emp) {
     const s = statusInfo(c.dias);
     const dl = c.dias < 0 ? `${Math.abs(c.dias)}d` : `${c.dias}d`;
     const ds = c.dias < 0 ? 'atrás' : c.dias === 0 ? 'hoje!' : 'restantes';
-    const emitir = c.links?.emitir ? `<a class="btn-emit" href="${c.links.emitir}" target="_blank" rel="noopener">↗ Emitir</a>` : '';
+    // Emissão automática: some o botão manual enquanto a rotina estiver dando conta.
+    // Volta o "Emitir" se a última tentativa falhou ou se a certidão venceu.
+    const auto = c.auto?.modo === 'auto';
+    const autoFalhou = auto && (c.auto.status === 'falha' || c.dias < 0);
+    const dicaAuto = c.auto?.em ? `Última tentativa: ${c.auto.em}` : 'Renovada automaticamente 5 dias antes do vencimento';
+    const motivoFalha = c.auto?.status === 'falha'
+      ? `Falhou em ${c.auto.em}: ${c.auto.mensagem}`
+      : 'Venceu sem renovação automática';
+    const emitir = auto && !autoFalhou
+      ? `<span class="btn-auto" title="${esc(dicaAuto)}">⚙ Automático</span>`
+      : c.links?.emitir ? `<a class="btn-emit" href="${c.links.emitir}" target="_blank" rel="noopener">↗ Emitir</a>` : '';
+    const avisoFalha = autoFalhou ? `<div class="auto-falha" title="${esc(motivoFalha)}">⚠ Emissão automática falhou — emitir manualmente</div>` : '';
     const comprovar = c.links?.comprovar ? `<a class="btn-check" href="${c.links.comprovar}" target="_blank" rel="noopener">✓ Comprovar</a>` : '';
     return `<div class="cert-card ${s.cls}" style="animation-delay:${i*0.05}s">
       <div class="cert-dot ${s.dot}"></div>
@@ -475,6 +488,7 @@ function renderEmpresa(emp) {
         <div class="cert-name">${c.nome}</div>
         <div class="cert-org">${c.orgao}</div>
         <span class="pill ${s.pill}">${s.label}</span>
+        ${avisoFalha}
       </div>
       <div class="cert-right">
         <div class="cert-dias">
