@@ -533,7 +533,14 @@ function renderEmpresa(emp) {
 }
 
 function renderComprovacoes(emp) {
-  const lista = emp.comprovacoes || [];
+  // O status vem do último processamento; a CND pode ter vencido depois disso,
+  // então confere de novo com a data de hoje.
+  const lista = (emp.comprovacoes || []).map(c => {
+    const cnd = c.cnd && emp.certidoes.find(x => x.nome === c.cnd);
+    if (cnd && diasRestantes(cnd.vencimento) < 0 && c.status !== 'aguardando')
+      return { ...c, status: 'aguardando', detalhe: 'CND vencida — refazer junto com a nova CND' };
+    return c;
+  });
   if (!lista.length) return '';
   const rotulo = { ok: ['Em dia','pill-green'], faltando: ['Pendente','pill-orange'],
     desatualizada: ['Desatualizada','pill-orange'], aguardando: ['CND vencida','pill-red'], opcional: ['Opcional','pill-blue'] };

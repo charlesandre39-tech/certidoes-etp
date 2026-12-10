@@ -20,7 +20,7 @@
             "modo": "auto",
             "status": "falha",
             "mensagem": "API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email.",
-            "em": "09/12/2026 14:00"
+            "em": "09/12/2026 23:59"
           }
         },
         {
@@ -981,7 +981,11 @@
           "status": "aguardando",
           "detalhe": "CND vencida — refazer junto com a nova CND",
           "link": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
-          "auto": true
+          "auto": true,
+          "prints_falha": [
+            "Falha_FGTS_1.png",
+            "Falha_FGTS_2.png"
+          ]
         },
         {
           "nome": "Validação Prefeitura",
@@ -1019,7 +1023,7 @@
           "arquivo": "ConsultaOptantes.pdf",
           "data": "2026-12-08",
           "status": "ok",
-          "detalhe": "tem 1 dias",
+          "detalhe": "tem 2 dias",
           "link": "https://consopt.www8.receita.fazenda.gov.br/consultaoptantes",
           "auto": true
         }
@@ -1045,7 +1049,7 @@
             "modo": "auto",
             "status": "falha",
             "mensagem": "API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email.",
-            "em": "09/12/2026 14:00"
+            "em": "09/12/2026 23:59"
           }
         },
         {
@@ -1319,8 +1323,8 @@
           "cnd": "CND FGTS",
           "arquivo": "Histórico do Empregador.pdf",
           "data": "2026-11-10",
-          "status": "ok",
-          "detalhe": "confere com a CND emitida 10/11/2026",
+          "status": "aguardando",
+          "detalhe": "CND vencida — refazer junto com a nova CND",
           "link": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
           "auto": true,
           "prints_falha": [
@@ -1364,13 +1368,13 @@
           "arquivo": "ConsultaOptantes.pdf",
           "data": "2026-12-09",
           "status": "ok",
-          "detalhe": "tem 0 dias",
+          "detalhe": "tem 1 dias",
           "link": "https://consopt.www8.receita.fazenda.gov.br/consultaoptantes",
           "auto": true
         }
       ]
     }
   ],
-  "atualizado": "2026-12-09",
-  "gerado_em": "09/12/2026 23:57"
+  "atualizado": "2026-12-10",
+  "gerado_em": "10/12/2026 00:17"
 }
