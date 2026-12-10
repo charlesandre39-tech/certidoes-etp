@@ -20,25 +20,7 @@
             "modo": "auto",
             "status": "falha",
             "mensagem": "API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email.",
-            "em": "09/12/2026 23:59"
-          }
-        },
-        {
-          "nome": "CND TRABALHISTA",
-          "orgao": "Justiça do Trabalho do Amazonas",
-          "vencimento": "2026-12-15",
-          "emissao": "2026-06-18",
-          "arquivo": "CND TRABALHISTA 15-12-2026.pdf",
-          "vigencia_dias": 180,
-          "links": {
-            "emitir": "https://www.tst.jus.br/certidao",
-            "comprovar": "https://www.tst.jus.br/certidao"
-          },
-          "auto": {
-            "modo": "auto",
-            "status": "ok",
-            "mensagem": "",
-            "em": ""
+            "em": "10/12/2026 08:00"
           }
         },
         {
@@ -105,6 +87,24 @@
             "status": "ok",
             "mensagem": "",
             "em": ""
+          }
+        },
+        {
+          "nome": "CND TRABALHISTA",
+          "orgao": "Justiça do Trabalho do Amazonas",
+          "vencimento": "2027-06-08",
+          "emissao": "2026-12-10",
+          "arquivo": "CND TRABALHISTA 08-06-2027.pdf",
+          "vigencia_dias": 180,
+          "links": {
+            "emitir": "https://www.tst.jus.br/certidao",
+            "comprovar": "https://www.tst.jus.br/certidao"
+          },
+          "auto": {
+            "modo": "auto",
+            "status": "ok",
+            "mensagem": "nova certidão CND TRABALHISTA 08-06-2027.pdf (anterior movida para Antigas)",
+            "em": "10/12/2026 08:00"
           }
         }
       ],
@@ -960,6 +960,18 @@
             "emitir": "https://sistemas.sefaz.am.gov.br/GAE/mnt/dividaAtiva/certidaoNegativa/emitirCertidaoNegativaNaoContPortal.do",
             "comprovar": "https://online.sefaz.am.gov.br/CertidaoNegativa/vlCertidao.asp"
           }
+        },
+        {
+          "nome": "CND TRABALHISTA",
+          "orgao": "Justiça do Trabalho do Amazonas",
+          "vencimento": "2026-12-15",
+          "emissao": "2026-06-18",
+          "arquivo": "CND TRABALHISTA 15-12-2026.pdf",
+          "vigencia_dias": 180,
+          "links": {
+            "emitir": "https://www.tst.jus.br/certidao",
+            "comprovar": "https://www.tst.jus.br/certidao"
+          }
         }
       ],
       "comprovacoes": [
@@ -1049,7 +1061,7 @@
             "modo": "auto",
             "status": "falha",
             "mensagem": "API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email.",
-            "em": "09/12/2026 23:59"
+            "em": "10/12/2026 08:00"
           }
         },
         {
@@ -1376,5 +1388,5 @@
     }
   ],
   "atualizado": "2026-12-10",
-  "gerado_em": "10/12/2026 00:17"
+  "gerado_em": "10/12/2026 08:00"
 }
