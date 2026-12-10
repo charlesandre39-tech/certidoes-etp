@@ -1366,11 +1366,11 @@
           "status": "ok",
           "detalhe": "tem 0 dias",
           "link": "https://consopt.www8.receita.fazenda.gov.br/consultaoptantes",
-          "auto": false
+          "auto": true
         }
       ]
     }
   ],
   "atualizado": "2026-12-09",
-  "gerado_em": "09/12/2026 23:41"
+  "gerado_em": "09/12/2026 23:57"
 }
