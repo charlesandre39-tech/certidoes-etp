@@ -20,22 +20,7 @@
             "modo": "auto",
             "status": "falha",
             "mensagem": "API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email.",
-            "em": "10/12/2026 08:00"
-          }
-        },
-        {
-          "nome": "CND FALÊNCIA",
-          "orgao": "Tribunal de Justiça do Amazonas",
-          "vencimento": "2026-12-26",
-          "emissao": "2026-11-26",
-          "arquivo": "CND FALÊNCIA 26-12-2026.pdf",
-          "vigencia_dias": 30,
-          "links": {
-            "emitir": "https://sistemas.tjam.jus.br/certidaounica/#/home",
-            "comprovar": "https://sistemas.tjam.jus.br/certidaounica/#/home"
-          },
-          "auto": {
-            "modo": "manual"
+            "em": "10/12/2026 14:00"
           }
         },
         {
@@ -54,6 +39,21 @@
             "status": "ok",
             "mensagem": "",
             "em": ""
+          }
+        },
+        {
+          "nome": "CND FALÊNCIA",
+          "orgao": "Tribunal de Justiça do Amazonas",
+          "vencimento": "2027-01-09",
+          "emissao": "2026-12-10",
+          "arquivo": "CND FALÊNCIA 09-01-2027.pdf",
+          "vigencia_dias": 30,
+          "links": {
+            "emitir": "https://sistemas.tjam.jus.br/certidaounica/#/home",
+            "comprovar": "https://sistemas.tjam.jus.br/certidaounica/#/home"
+          },
+          "auto": {
+            "modo": "manual"
           }
         },
         {
@@ -972,6 +972,18 @@
             "emitir": "https://www.tst.jus.br/certidao",
             "comprovar": "https://www.tst.jus.br/certidao"
           }
+        },
+        {
+          "nome": "CND FALÊNCIA",
+          "orgao": "Tribunal de Justiça do Amazonas",
+          "vencimento": "2026-12-26",
+          "emissao": "2026-11-26",
+          "arquivo": "CND FALÊNCIA 26-12-2026.pdf",
+          "vigencia_dias": 30,
+          "links": {
+            "emitir": "https://sistemas.tjam.jus.br/certidaounica/#/home",
+            "comprovar": "https://sistemas.tjam.jus.br/certidaounica/#/home"
+          }
         }
       ],
       "comprovacoes": [
@@ -1061,7 +1073,7 @@
             "modo": "auto",
             "status": "falha",
             "mensagem": "API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email.",
-            "em": "10/12/2026 08:00"
+            "em": "10/12/2026 14:00"
           }
         },
         {
@@ -1388,5 +1400,5 @@
     }
   ],
   "atualizado": "2026-12-10",
-  "gerado_em": "10/12/2026 08:00"
+  "gerado_em": "10/12/2026 17:52"
 }
