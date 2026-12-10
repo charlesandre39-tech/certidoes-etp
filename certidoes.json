@@ -19,8 +19,8 @@
           "auto": {
             "modo": "auto",
             "status": "falha",
-            "mensagem": "API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email.",
-            "em": "10/12/2026 14:00"
+            "mensagem": "Infosimples: API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email. | Carimbo Verde: A fonte não respondeu (erro 404).",
+            "em": "10/12/2026 18:04"
           }
         },
         {
@@ -993,10 +993,10 @@
         {
           "nome": "Validação Falência",
           "cnd": "CND FALÊNCIA",
-          "arquivo": "",
-          "data": "",
-          "status": "faltando",
-          "detalhe": "sem arquivo na pasta",
+          "arquivo": "Validação_Falência.pdf",
+          "data": "2026-12-10",
+          "status": "ok",
+          "detalhe": "confere com a CND emitida 10/12/2026",
           "link": "https://sistemas.tjam.jus.br/certidaounica/#/home",
           "auto": false
         },
@@ -1075,8 +1075,8 @@
           "auto": {
             "modo": "auto",
             "status": "falha",
-            "mensagem": "API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email.",
-            "em": "10/12/2026 14:00"
+            "mensagem": "Infosimples: API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email. | Carimbo Verde: A fonte não respondeu (erro 404).",
+            "em": "10/12/2026 18:04"
           }
         },
         {
@@ -1341,10 +1341,10 @@
         {
           "nome": "Validação Falência",
           "cnd": "CND FALÊNCIA",
-          "arquivo": "",
-          "data": "",
-          "status": "faltando",
-          "detalhe": "sem arquivo na pasta",
+          "arquivo": "Validação_Falência.pdf",
+          "data": "2026-12-10",
+          "status": "ok",
+          "detalhe": "confere com a CND emitida 24/11/2026",
           "link": "https://sistemas.tjam.jus.br/certidaounica/#/home",
           "auto": false
         },
@@ -1406,5 +1406,5 @@
     }
   ],
   "atualizado": "2026-12-10",
-  "gerado_em": "10/12/2026 17:57"
+  "gerado_em": "10/12/2026 18:09"
 }
