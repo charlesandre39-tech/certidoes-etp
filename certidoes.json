@@ -71,7 +71,10 @@
             "comprovar": "https://semefatende.manaus.am.gov.br/servicoJanela.php?servico=1415"
           },
           "auto": {
-            "modo": "manual"
+            "modo": "auto",
+            "status": "ok",
+            "mensagem": "",
+            "em": ""
           }
         },
         {
@@ -1135,7 +1138,10 @@
             "comprovar": "https://semefatende.manaus.am.gov.br/servicoJanela.php?servico=1415"
           },
           "auto": {
-            "modo": "manual"
+            "modo": "auto",
+            "status": "ok",
+            "mensagem": "",
+            "em": ""
           }
         },
         {
@@ -1386,5 +1392,5 @@
     }
   ],
   "atualizado": "2026-12-10",
-  "gerado_em": "10/12/2026 18:39"
+  "gerado_em": "10/12/2026 19:19"
 }
