@@ -991,16 +991,6 @@
       ],
       "comprovacoes": [
         {
-          "nome": "Validação Falência",
-          "cnd": "CND FALÊNCIA",
-          "arquivo": "Validação_Falência.pdf",
-          "data": "2026-12-10",
-          "status": "ok",
-          "detalhe": "confere com a CND emitida 10/12/2026",
-          "link": "https://sistemas.tjam.jus.br/certidaounica/#/home",
-          "auto": false
-        },
-        {
           "nome": "Histórico do Empregador",
           "cnd": "CND FGTS",
           "arquivo": "Histórico do Empregador.pdf",
@@ -1339,16 +1329,6 @@
       ],
       "comprovacoes": [
         {
-          "nome": "Validação Falência",
-          "cnd": "CND FALÊNCIA",
-          "arquivo": "Validação_Falência.pdf",
-          "data": "2026-12-10",
-          "status": "ok",
-          "detalhe": "confere com a CND emitida 24/11/2026",
-          "link": "https://sistemas.tjam.jus.br/certidaounica/#/home",
-          "auto": false
-        },
-        {
           "nome": "Histórico do Empregador",
           "cnd": "CND FGTS",
           "arquivo": "Histórico do Empregador.pdf",
@@ -1406,5 +1386,5 @@
     }
   ],
   "atualizado": "2026-12-10",
-  "gerado_em": "10/12/2026 18:09"
+  "gerado_em": "10/12/2026 18:39"
 }
