@@ -20,7 +20,7 @@
             "modo": "auto",
             "status": "falha",
             "mensagem": "API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email.",
-            "em": "08/12/2026 14:00"
+            "em": "09/12/2026 14:00"
           }
         },
         {
@@ -961,6 +961,68 @@
             "comprovar": "https://online.sefaz.am.gov.br/CertidaoNegativa/vlCertidao.asp"
           }
         }
+      ],
+      "comprovacoes": [
+        {
+          "nome": "Validação Falência",
+          "cnd": "CND FALÊNCIA",
+          "arquivo": "",
+          "data": "",
+          "status": "faltando",
+          "detalhe": "sem arquivo na pasta",
+          "link": "https://sistemas.tjam.jus.br/certidaounica/#/home",
+          "auto": false
+        },
+        {
+          "nome": "Histórico do Empregador",
+          "cnd": "CND FGTS",
+          "arquivo": "Histórico do Empregador.pdf",
+          "data": "2026-11-10",
+          "status": "aguardando",
+          "detalhe": "CND vencida — refazer junto com a nova CND",
+          "link": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
+          "auto": true
+        },
+        {
+          "nome": "Validação Prefeitura",
+          "cnd": "CND PREFEITURA",
+          "arquivo": "Validação_prefeitura.pdf",
+          "data": "2026-07-28",
+          "status": "ok",
+          "detalhe": "confere com a CND emitida 28/07/2026",
+          "link": "https://semefatende.manaus.am.gov.br/servicoJanela.php?servico=1415",
+          "auto": false
+        },
+        {
+          "nome": "Validação Receita",
+          "cnd": "CND RECEITA FEDERAL",
+          "arquivo": "",
+          "data": "",
+          "status": "opcional",
+          "detalhe": "não exigida (incluir se houver)",
+          "link": "https://servicos.receita.fazenda.gov.br/Servicos/certidao/certaut/NIAutentic.asp?origem=pj",
+          "auto": false
+        },
+        {
+          "nome": "Validação Sefaz",
+          "cnd": "CND SEFAZ",
+          "arquivo": "Validação_Sefaz.pdf",
+          "data": "2026-12-07",
+          "status": "ok",
+          "detalhe": "confere com a CND emitida 27/11/2026",
+          "link": "https://online.sefaz.am.gov.br/CertidaoNegativa/vlCertidao.asp",
+          "auto": true
+        },
+        {
+          "nome": "Consulta Optantes",
+          "cnd": null,
+          "arquivo": "ConsultaOptantes.pdf",
+          "data": "2026-12-08",
+          "status": "ok",
+          "detalhe": "tem 1 dias",
+          "link": "https://consopt.www8.receita.fazenda.gov.br/consultaoptantes",
+          "auto": true
+        }
       ]
     },
     {
@@ -983,7 +1045,7 @@
             "modo": "auto",
             "status": "falha",
             "mensagem": "API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email.",
-            "em": "08/12/2026 14:00"
+            "em": "09/12/2026 14:00"
           }
         },
         {
@@ -1240,9 +1302,75 @@
             "comprovar": "https://www.tst.jus.br/certidao"
           }
         }
+      ],
+      "comprovacoes": [
+        {
+          "nome": "Validação Falência",
+          "cnd": "CND FALÊNCIA",
+          "arquivo": "",
+          "data": "",
+          "status": "faltando",
+          "detalhe": "sem arquivo na pasta",
+          "link": "https://sistemas.tjam.jus.br/certidaounica/#/home",
+          "auto": false
+        },
+        {
+          "nome": "Histórico do Empregador",
+          "cnd": "CND FGTS",
+          "arquivo": "Histórico do Empregador.pdf",
+          "data": "2026-11-10",
+          "status": "ok",
+          "detalhe": "confere com a CND emitida 10/11/2026",
+          "link": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
+          "auto": true,
+          "prints_falha": [
+            "Falha_FGTS_1.png",
+            "Falha_FGTS_2.png"
+          ]
+        },
+        {
+          "nome": "Validação Prefeitura",
+          "cnd": "CND PREFEITURA",
+          "arquivo": "Validação_Prefeitura.pdf",
+          "data": "2026-12-09",
+          "status": "ok",
+          "detalhe": "confere com a CND emitida 02/07/2026",
+          "link": "https://semefatende.manaus.am.gov.br/servicoJanela.php?servico=1415",
+          "auto": false
+        },
+        {
+          "nome": "Validação Receita",
+          "cnd": "CND RECEITA FEDERAL",
+          "arquivo": "",
+          "data": "",
+          "status": "opcional",
+          "detalhe": "não exigida (incluir se houver)",
+          "link": "https://servicos.receita.fazenda.gov.br/Servicos/certidao/certaut/NIAutentic.asp?origem=pj",
+          "auto": false
+        },
+        {
+          "nome": "Validação Sefaz",
+          "cnd": "CND SEFAZ",
+          "arquivo": "Validação_Sefaz.pdf",
+          "data": "2026-12-07",
+          "status": "ok",
+          "detalhe": "confere com a CND emitida 24/11/2026",
+          "link": "https://online.sefaz.am.gov.br/CertidaoNegativa/vlCertidao.asp",
+          "auto": true
+        },
+        {
+          "nome": "Consulta Optantes",
+          "cnd": null,
+          "arquivo": "ConsultaOptantes.pdf",
+          "data": "2026-12-09",
+          "status": "ok",
+          "detalhe": "tem 0 dias",
+          "link": "https://consopt.www8.receita.fazenda.gov.br/consultaoptantes",
+          "auto": false
+        }
       ]
     }
   ],
   "atualizado": "2026-12-09",
-  "gerado_em": "09/12/2026 10:13"
+  "gerado_em": "09/12/2026 23:41"
 }

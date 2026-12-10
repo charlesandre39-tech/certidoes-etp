@@ -72,6 +72,15 @@
   .btn-check { border: 0.5px solid rgba(96,200,240,0.4); background: transparent; color: var(--blue); }
   .btn-check:hover { background: var(--blue-bg); }
   .btn-auto { font-family: 'DM Mono', monospace; font-size: 11px; padding: 5px 10px; border-radius: 6px; display: flex; align-items: center; gap: 4px; white-space: nowrap; cursor: help; border: 0.5px solid rgba(200,240,96,0.45); background: rgba(200,240,96,0.06); color: var(--accent); }
+  .comp-row { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; display: flex; align-items: center; gap: 12px; margin-bottom: 6px; border-left: 3px solid transparent; }
+  .comp-row.ok { border-left-color: var(--green); }
+  .comp-row.faltando, .comp-row.desatualizada { border-left-color: var(--orange); }
+  .comp-row.aguardando { border-left-color: var(--red); }
+  .comp-row.opcional { opacity: 0.6; }
+  .comp-info { flex: 1; min-width: 0; }
+  .comp-nome { font-size: 14px; font-weight: 600; }
+  .comp-det { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--muted); margin-top: 2px; }
+  .comp-data { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--muted); text-align: right; white-space: nowrap; }
   .auto-falha { font-family: 'DM Mono', monospace; font-size: 10px; color: var(--orange); margin-top: 4px; cursor: help; }
 
 
@@ -518,8 +527,33 @@ function renderEmpresa(emp) {
     ${grupo('🟠 Crítico — vencem em até 2 dias', certs.filter(c=>c.dias>=0&&c.dias<=2), 2)}
     ${grupo('🔵 Atenção — vencem em até 5 dias', certs.filter(c=>c.dias>2&&c.dias<=5), 4)}
     ${grupo('🟢 Em dia', certs.filter(c=>c.dias>5), 6)}
+    ${renderComprovacoes(emp)}
     ${renderContratos(emp)}
   `;
+}
+
+function renderComprovacoes(emp) {
+  const lista = emp.comprovacoes || [];
+  if (!lista.length) return '';
+  const rotulo = { ok: ['Em dia','pill-green'], faltando: ['Pendente','pill-orange'],
+    desatualizada: ['Desatualizada','pill-orange'], aguardando: ['CND vencida','pill-red'], opcional: ['Opcional','pill-blue'] };
+  const pend = lista.filter(c => ['faltando','desatualizada','aguardando'].includes(c.status)).length;
+  const linhas = lista.map(c => {
+    const [txt, pill] = rotulo[c.status] || [c.status, 'pill-blue'];
+    const prints = c.prints_falha?.length ? ` · ${c.prints_falha.length} print(s) de falha do portal` : '';
+    const btn = c.auto && c.status !== 'aguardando' && c.status !== 'faltando' && c.status !== 'desatualizada'
+      ? `<span class="btn-auto" title="Gerada pela rotina diária">⚙ Automático</span>`
+      : c.link ? `<a class="btn-check" href="${esc(c.link)}" target="_blank" rel="noopener">↗ Gerar</a>` : '';
+    return `<div class="comp-row ${esc(c.status)}">
+      <div class="comp-info">
+        <div class="comp-nome">${esc(c.nome)} <span class="pill ${pill}" style="margin:0 0 0 6px">${txt}</span></div>
+        <div class="comp-det">${c.cnd ? esc(c.cnd) + ' · ' : ''}${esc(c.detalhe)}${esc(prints)}</div>
+      </div>
+      <div class="comp-data">${c.data ? fmtData(c.data) : '—'}${c.arquivo ? `<div title="${esc(c.arquivo)}" style="max-width:160px;overflow:hidden;text-overflow:ellipsis">${esc(c.arquivo)}</div>` : ''}</div>
+      <div class="btn-group">${btn}</div>
+    </div>`;
+  }).join('');
+  return `<div class="section-label">📎 Comprovações do pedido de pagamento${pend ? ` — ${pend} pendente(s)` : ''}</div>${linhas}`;
 }
 
 function renderGantt(emp) {
