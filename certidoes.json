@@ -19,8 +19,8 @@
           "auto": {
             "modo": "auto",
             "status": "falha",
-            "mensagem": "Infosimples: API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email. | Carimbo Verde: A fonte não respondeu (erro 404).",
-            "em": "10/12/2026 18:04"
+            "mensagem": "Infosimples: API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email. — órgão fora do ar, tento de novo sem custo",
+            "em": "11/12/2026 08:00"
           }
         },
         {
@@ -1043,7 +1043,7 @@
           "arquivo": "ConsultaOptantes.pdf",
           "data": "2026-12-08",
           "status": "ok",
-          "detalhe": "tem 2 dias",
+          "detalhe": "tem 3 dias",
           "link": "https://consopt.www8.receita.fazenda.gov.br/consultaoptantes",
           "auto": true
         }
@@ -1068,8 +1068,8 @@
           "auto": {
             "modo": "auto",
             "status": "falha",
-            "mensagem": "Infosimples: API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email. | Carimbo Verde: A fonte não respondeu (erro 404).",
-            "em": "10/12/2026 18:04"
+            "mensagem": "Infosimples: API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email. — órgão fora do ar, tento de novo sem custo",
+            "em": "11/12/2026 08:00"
           }
         },
         {
@@ -1384,13 +1384,13 @@
           "arquivo": "ConsultaOptantes.pdf",
           "data": "2026-12-09",
           "status": "ok",
-          "detalhe": "tem 1 dias",
+          "detalhe": "tem 2 dias",
           "link": "https://consopt.www8.receita.fazenda.gov.br/consultaoptantes",
           "auto": true
         }
       ]
     }
   ],
-  "atualizado": "2026-12-10",
-  "gerado_em": "10/12/2026 19:19"
+  "atualizado": "2026-12-11",
+  "gerado_em": "11/12/2026 08:00"
 }
