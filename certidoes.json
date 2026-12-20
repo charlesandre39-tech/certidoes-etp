@@ -20,7 +20,7 @@
             "modo": "auto",
             "status": "falha",
             "mensagem": "Infosimples: API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email. — órgão fora do ar, tento de novo sem custo",
-            "em": "19/12/2026 08:47"
+            "em": "20/12/2026 10:03"
           }
         },
         {
@@ -1043,7 +1043,7 @@
           "arquivo": "ConsultaOptantes.pdf",
           "data": "2026-12-08",
           "status": "ok",
-          "detalhe": "tem 11 dias",
+          "detalhe": "tem 12 dias",
           "link": "https://consopt.www8.receita.fazenda.gov.br/consultaoptantes",
           "auto": true
         }
@@ -1069,7 +1069,7 @@
             "modo": "auto",
             "status": "falha",
             "mensagem": "Infosimples: API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email. — órgão fora do ar, tento de novo sem custo",
-            "em": "19/12/2026 08:47"
+            "em": "20/12/2026 10:03"
           }
         },
         {
@@ -1396,13 +1396,13 @@
           "arquivo": "ConsultaOptantes.pdf",
           "data": "2026-12-09",
           "status": "ok",
-          "detalhe": "tem 10 dias",
+          "detalhe": "tem 11 dias",
           "link": "https://consopt.www8.receita.fazenda.gov.br/consultaoptantes",
           "auto": true
         }
       ]
     }
   ],
-  "atualizado": "2026-12-19",
-  "gerado_em": "19/12/2026 08:47"
+  "atualizado": "2026-12-20",
+  "gerado_em": "20/12/2026 10:03"
 }
