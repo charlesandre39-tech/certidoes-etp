@@ -1396,9 +1396,9 @@
           "nome": "Validação Sefaz",
           "cnd": "CND SEFAZ",
           "arquivo": "Validação_Sefaz.pdf",
-          "data": "2026-12-07",
-          "status": "desatualizada",
-          "detalhe": "anterior à CND vigente (emitida 21/12/2026)",
+          "data": "2026-12-21",
+          "status": "ok",
+          "detalhe": "confere com a CND emitida 21/12/2026",
           "link": "https://online.sefaz.am.gov.br/CertidaoNegativa/vlCertidao.asp",
           "auto": true
         },
