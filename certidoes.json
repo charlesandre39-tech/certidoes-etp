@@ -20,7 +20,7 @@
             "modo": "auto",
             "status": "falha",
             "mensagem": "Infosimples: API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email. — órgão fora do ar, tento de novo sem custo",
-            "em": "20/12/2026 14:00"
+            "em": "21/12/2026 09:13"
           }
         },
         {
@@ -1069,7 +1069,7 @@
             "modo": "auto",
             "status": "falha",
             "mensagem": "Infosimples: API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email. — órgão fora do ar, tento de novo sem custo",
-            "em": "20/12/2026 14:00"
+            "em": "21/12/2026 09:13"
           }
         },
         {
@@ -1416,5 +1416,5 @@
     }
   ],
   "atualizado": "2026-12-21",
-  "gerado_em": "21/12/2026 01:19"
+  "gerado_em": "21/12/2026 09:13"
 }
