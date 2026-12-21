@@ -20,7 +20,7 @@
             "modo": "auto",
             "status": "falha",
             "mensagem": "Infosimples: API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email. — órgão fora do ar, tento de novo sem custo",
-            "em": "20/12/2026 10:03"
+            "em": "20/12/2026 14:00"
           }
         },
         {
@@ -1043,7 +1043,7 @@
           "arquivo": "ConsultaOptantes.pdf",
           "data": "2026-12-08",
           "status": "ok",
-          "detalhe": "tem 12 dias",
+          "detalhe": "tem 13 dias",
           "link": "https://consopt.www8.receita.fazenda.gov.br/consultaoptantes",
           "auto": true
         }
@@ -1069,25 +1069,7 @@
             "modo": "auto",
             "status": "falha",
             "mensagem": "Infosimples: API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email. — órgão fora do ar, tento de novo sem custo",
-            "em": "20/12/2026 10:03"
-          }
-        },
-        {
-          "nome": "CND SEFAZ",
-          "orgao": "Secretaria de Estado da Fazenda do Amazonas",
-          "vencimento": "2026-12-24",
-          "emissao": "2026-11-24",
-          "arquivo": "CND SEFAZ 24-12-2026-vetra.pdf",
-          "vigencia_dias": 30,
-          "links": {
-            "emitir": "https://sistemas.sefaz.am.gov.br/GAE/mnt/dividaAtiva/certidaoNegativa/emitirCertidaoNegativaNaoContPortal.do",
-            "comprovar": "https://online.sefaz.am.gov.br/CertidaoNegativa/vlCertidao.asp"
-          },
-          "auto": {
-            "modo": "auto",
-            "status": "falha",
-            "mensagem": "Infosimples: TimeoutExpired: Command '['C:\\\\Program Files (x86)\\\\Microsoft\\\\Edge\\\\Application\\\\msedge.exe', '--headless', '--disable-gpu', '--no-pdf-header-footer', '--print-to-pdf=C:\\\\Users\\\\carlo\\\\AppData\\\\Local\\\\Temp\\\\tmpurtackcj\\\\vetra_CND_SEFAZ_0.pdf', 'file:///C:/Users/carlo/AppData/Local/Temp/tmpurtackcj/vetra_CND_SEFAZ_0.html']' timed out after 120 seconds — não tento de novo; emitir manualmente",
-            "em": "19/12/2026 08:47"
+            "em": "20/12/2026 14:00"
           }
         },
         {
@@ -1160,6 +1142,24 @@
             "status": "ok",
             "mensagem": "Carimbo Verde: nova certidão CND FALÊNCIA 18-01-2027-vetra.pdf (anterior movida para Antigas) (R$ 0.51)",
             "em": "19/12/2026 08:47"
+          }
+        },
+        {
+          "nome": "CND SEFAZ",
+          "orgao": "Secretaria de Estado da Fazenda do Amazonas",
+          "vencimento": "2027-01-20",
+          "emissao": "2026-12-21",
+          "arquivo": "CND SEFAZ 20-01-2027-vetra.pdf",
+          "vigencia_dias": 30,
+          "links": {
+            "emitir": "https://sistemas.sefaz.am.gov.br/GAE/mnt/dividaAtiva/certidaoNegativa/emitirCertidaoNegativaNaoContPortal.do",
+            "comprovar": "https://online.sefaz.am.gov.br/CertidaoNegativa/vlCertidao.asp"
+          },
+          "auto": {
+            "modo": "auto",
+            "status": "ok",
+            "mensagem": "nova certidão CND SEFAZ 20-01-2027-vetra.pdf (anterior movida para Antigas) (refeita em 21/12)",
+            "em": "21/12/2026 01:14"
           }
         }
       ],
@@ -1321,6 +1321,18 @@
           }
         },
         {
+          "nome": "CND SEFAZ",
+          "orgao": "Secretaria de Estado da Fazenda do Amazonas",
+          "vencimento": "2026-12-24",
+          "emissao": "2026-11-24",
+          "arquivo": "CND SEFAZ 24-12-2026-vetra.pdf",
+          "vigencia_dias": 30,
+          "links": {
+            "emitir": "https://sistemas.sefaz.am.gov.br/GAE/mnt/dividaAtiva/certidaoNegativa/emitirCertidaoNegativaNaoContPortal.do",
+            "comprovar": "https://online.sefaz.am.gov.br/CertidaoNegativa/vlCertidao.asp"
+          }
+        },
+        {
           "nome": "CND FALÊNCIA",
           "orgao": "Tribunal de Justiça do Amazonas",
           "vencimento": "2026-12-24",
@@ -1385,8 +1397,8 @@
           "cnd": "CND SEFAZ",
           "arquivo": "Validação_Sefaz.pdf",
           "data": "2026-12-07",
-          "status": "ok",
-          "detalhe": "confere com a CND emitida 24/11/2026",
+          "status": "desatualizada",
+          "detalhe": "anterior à CND vigente (emitida 21/12/2026)",
           "link": "https://online.sefaz.am.gov.br/CertidaoNegativa/vlCertidao.asp",
           "auto": true
         },
@@ -1396,13 +1408,13 @@
           "arquivo": "ConsultaOptantes.pdf",
           "data": "2026-12-09",
           "status": "ok",
-          "detalhe": "tem 11 dias",
+          "detalhe": "tem 12 dias",
           "link": "https://consopt.www8.receita.fazenda.gov.br/consultaoptantes",
           "auto": true
         }
       ]
     }
   ],
-  "atualizado": "2026-12-20",
-  "gerado_em": "20/12/2026 10:03"
+  "atualizado": "2026-12-21",
+  "gerado_em": "21/12/2026 01:19"
 }
