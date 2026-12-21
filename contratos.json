@@ -59,6 +59,45 @@
       ],
       "status": "vigente",
       "observacoes": ""
+    },
+    {
+      "id": "c0nmfuhbzpvfr",
+      "empresa_id": "vetra",
+      "orgao": "Prefeitura de Itamarati",
+      "numero": "060/2026",
+      "objeto": "contratação de empresa para aerolevantamento fotogramétrico com drone e implantação da base cartográfica digital do perímetro urbano do município de Itamarati/AM",
+      "valor": 63883.63,
+      "inicio": "2026-11-16",
+      "fim": "2027-05-15",
+      "prorrogavel": true,
+      "prorrogacoes_feitas": 0,
+      "alertas_dias": [
+        60,
+        30,
+        15
+      ],
+      "status": "vigente",
+      "observacoes": "Dispensa 025/2026 (art. 75, II). Vigência 180 dias; execução até 60 dias da Ordem de Serviço. Contratação por escopo: prorroga automaticamente se o objeto não for concluído (art. 111). Assinado em 16/11/2026."
+    },
+    {
+      "id": "coo8edifewzwe",
+      "empresa_id": "vetra",
+      "orgao": "Prefeitura de Envira",
+      "numero": "070/2026",
+      "objeto": "contratação de empresa especializada para a prestação de serviços técnicos de engenharia destinados à elaboração e à revisão de projetos de infraestrutura viária e de abastecimento de água no Município de Envira/AM",
+      "valor": 80430.2,
+      "inicio": "2026-07-30",
+      "fim": "2027-07-30",
+      "prorrogavel": true,
+      "prorrogacoes_feitas": 0,
+      "alertas_dias": [
+        120,
+        90,
+        60,
+        30
+      ],
+      "status": "vigente",
+      "observacoes": "Dispensa 014/2026 (art. 75, I). Vigência 12 meses a partir da assinatura em 30/07/2026; extrato publicado no DOM-AM em 11/12/2026 (cód. 3C7CD118). Obs.: o extrato traz 'Envira/AM, 29 de junho de 2026' no fecho — conferir a data de assinatura no contrato."
     }
   ]
 }
