@@ -6,24 +6,6 @@
       "cnpj": "43.431.191/0001-59",
       "certidoes": [
         {
-          "nome": "CND FGTS",
-          "orgao": "Caixa Econômica Federal",
-          "vencimento": "2026-12-08",
-          "emissao": "2026-11-09",
-          "arquivo": "CND FGTS 08-12-2026.pdf",
-          "vigencia_dias": 29,
-          "links": {
-            "emitir": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
-            "comprovar": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
-          },
-          "auto": {
-            "modo": "auto",
-            "status": "falha",
-            "mensagem": "Infosimples: API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email. — órgão fora do ar, tento de novo sem custo",
-            "em": "21/12/2026 09:13"
-          }
-        },
-        {
           "nome": "CND SEFAZ",
           "orgao": "Secretaria de Estado da Fazenda do Amazonas",
           "vencimento": "2026-12-27",
@@ -39,6 +21,24 @@
             "status": "ok",
             "mensagem": "",
             "em": ""
+          }
+        },
+        {
+          "nome": "CND FGTS",
+          "orgao": "Caixa Econômica Federal",
+          "vencimento": "2027-01-01",
+          "emissao": "2026-12-03",
+          "arquivo": "CND FGTS 01-01-2027.pdf",
+          "vigencia_dias": 29,
+          "links": {
+            "emitir": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
+            "comprovar": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+          },
+          "auto": {
+            "modo": "auto",
+            "status": "ok",
+            "mensagem": "nova certidão CND FGTS 01-01-2027.pdf (anterior movida para Antigas)",
+            "em": "21/12/2026 14:00"
           }
         },
         {
@@ -968,6 +968,18 @@
           }
         },
         {
+          "nome": "CND FGTS",
+          "orgao": "Caixa Econômica Federal",
+          "vencimento": "2026-12-08",
+          "emissao": "2026-11-09",
+          "arquivo": "CND FGTS 08-12-2026.pdf",
+          "vigencia_dias": 29,
+          "links": {
+            "emitir": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
+            "comprovar": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+          }
+        },
+        {
           "nome": "CND TRABALHISTA",
           "orgao": "Justiça do Trabalho do Amazonas",
           "vencimento": "2026-12-15",
@@ -998,8 +1010,8 @@
           "cnd": "CND FGTS",
           "arquivo": "Histórico do Empregador.pdf",
           "data": "2026-11-10",
-          "status": "aguardando",
-          "detalhe": "CND vencida — refazer junto com a nova CND",
+          "status": "desatualizada",
+          "detalhe": "anterior à CND vigente (emitida 03/12/2026)",
           "link": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
           "auto": true,
           "prints_falha": [
@@ -1055,24 +1067,6 @@
       "cnpj": "67.740.857/0001-19",
       "certidoes": [
         {
-          "nome": "CND FGTS",
-          "orgao": "Caixa Econômica Federal",
-          "vencimento": "2026-12-09",
-          "emissao": "2026-11-10",
-          "arquivo": "CND FGTS 09-12-2026.pdf",
-          "vigencia_dias": 29,
-          "links": {
-            "emitir": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
-            "comprovar": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
-          },
-          "auto": {
-            "modo": "auto",
-            "status": "falha",
-            "mensagem": "Infosimples: API respondeu 615: A API foi pausada temporariamente. O motivo mais provável para isso ter sido feito é instabilidade na fonte de origem. Se você notou que a fonte de origem está se comportando normalmente, entre em contato com o suporte via email. — órgão fora do ar, tento de novo sem custo",
-            "em": "21/12/2026 09:13"
-          }
-        },
-        {
           "nome": "CND TRABALHISTA",
           "orgao": "Justiça do Trabalho do Amazonas",
           "vencimento": "2026-12-29",
@@ -1124,6 +1118,24 @@
             "status": "ok",
             "mensagem": "",
             "em": ""
+          }
+        },
+        {
+          "nome": "CND FGTS",
+          "orgao": "Caixa Econômica Federal",
+          "vencimento": "2027-01-02",
+          "emissao": "2026-12-04",
+          "arquivo": "CND FGTS 02-01-2027-vetra.pdf",
+          "vigencia_dias": 29,
+          "links": {
+            "emitir": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
+            "comprovar": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+          },
+          "auto": {
+            "modo": "auto",
+            "status": "ok",
+            "mensagem": "nova certidão CND FGTS 02-01-2027-vetra.pdf (anterior movida para Antigas)",
+            "em": "21/12/2026 14:00"
           }
         },
         {
@@ -1321,6 +1333,18 @@
           }
         },
         {
+          "nome": "CND FGTS",
+          "orgao": "Caixa Econômica Federal",
+          "vencimento": "2026-12-09",
+          "emissao": "2026-11-10",
+          "arquivo": "CND FGTS 09-12-2026.pdf",
+          "vigencia_dias": 29,
+          "links": {
+            "emitir": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
+            "comprovar": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+          }
+        },
+        {
           "nome": "CND SEFAZ",
           "orgao": "Secretaria de Estado da Fazenda do Amazonas",
           "vencimento": "2026-12-24",
@@ -1363,8 +1387,8 @@
           "cnd": "CND FGTS",
           "arquivo": "Histórico do Empregador.pdf",
           "data": "2026-11-10",
-          "status": "aguardando",
-          "detalhe": "CND vencida — refazer junto com a nova CND",
+          "status": "desatualizada",
+          "detalhe": "anterior à CND vigente (emitida 04/12/2026)",
           "link": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
           "auto": true,
           "prints_falha": [
@@ -1416,5 +1440,5 @@
     }
   ],
   "atualizado": "2026-12-21",
-  "gerado_em": "21/12/2026 09:13"
+  "gerado_em": "21/12/2026 14:00"
 }
