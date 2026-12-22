@@ -8,9 +8,9 @@
         {
           "nome": "CND FGTS",
           "orgao": "Caixa Econômica Federal",
-          "vencimento": "2026-12-08",
-          "emissao": "2026-11-09",
-          "arquivo": "CND FGTS 08-12-2026.pdf",
+          "vencimento": "2027-01-01",
+          "emissao": "2026-12-03",
+          "arquivo": "CND FGTS 01-01-2027.pdf",
           "vigencia_dias": 29,
           "links": {
             "emitir": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
@@ -18,9 +18,9 @@
           },
           "auto": {
             "modo": "auto",
-            "status": "falha",
-            "mensagem": "Infosimples devolveu só um resumo, não o certificado oficial — emitir manualmente",
-            "em": "22/12/2026 13:43"
+            "status": "ok",
+            "mensagem": "Carimbo Verde: nova certidão CND FGTS 01-01-2027.pdf (anterior movida para Antigas) + Histórico do Empregador atualizado (R$ 0.51)",
+            "em": "22/12/2026 13:48"
           }
         },
         {
@@ -968,6 +968,18 @@
           }
         },
         {
+          "nome": "CND FGTS",
+          "orgao": "Caixa Econômica Federal",
+          "vencimento": "2026-12-08",
+          "emissao": "2026-11-09",
+          "arquivo": "CND FGTS 08-12-2026.pdf",
+          "vigencia_dias": 29,
+          "links": {
+            "emitir": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
+            "comprovar": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+          }
+        },
+        {
           "nome": "CND TRABALHISTA",
           "orgao": "Justiça do Trabalho do Amazonas",
           "vencimento": "2026-12-15",
@@ -1009,9 +1021,9 @@
           "nome": "Histórico do Empregador",
           "cnd": "CND FGTS",
           "arquivo": "Histórico do Empregador.pdf",
-          "data": "2026-11-10",
-          "status": "aguardando",
-          "detalhe": "CND vencida — refazer junto com a nova CND",
+          "data": "2026-12-22",
+          "status": "ok",
+          "detalhe": "confere com a CND emitida 03/12/2026",
           "link": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
           "auto": true,
           "prints_falha": [
@@ -1067,24 +1079,6 @@
       "cnpj": "67.740.857/0001-19",
       "certidoes": [
         {
-          "nome": "CND FGTS",
-          "orgao": "Caixa Econômica Federal",
-          "vencimento": "2026-12-09",
-          "emissao": "2026-11-10",
-          "arquivo": "CND FGTS 09-12-2026.pdf",
-          "vigencia_dias": 29,
-          "links": {
-            "emitir": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
-            "comprovar": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
-          },
-          "auto": {
-            "modo": "auto",
-            "status": "falha",
-            "mensagem": "Infosimples devolveu só um resumo, não o certificado oficial — emitir manualmente",
-            "em": "22/12/2026 13:43"
-          }
-        },
-        {
           "nome": "CND TRABALHISTA",
           "orgao": "Justiça do Trabalho do Amazonas",
           "vencimento": "2026-12-29",
@@ -1136,6 +1130,24 @@
             "status": "ok",
             "mensagem": "",
             "em": ""
+          }
+        },
+        {
+          "nome": "CND FGTS",
+          "orgao": "Caixa Econômica Federal",
+          "vencimento": "2027-01-02",
+          "emissao": "2026-12-04",
+          "arquivo": "CND FGTS 02-01-2027-vetra.pdf",
+          "vigencia_dias": 29,
+          "links": {
+            "emitir": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
+            "comprovar": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+          },
+          "auto": {
+            "modo": "auto",
+            "status": "ok",
+            "mensagem": "Carimbo Verde: nova certidão CND FGTS 02-01-2027-vetra.pdf (anterior movida para Antigas) + Histórico do Empregador atualizado (R$ 0.51)",
+            "em": "22/12/2026 13:48"
           }
         },
         {
@@ -1333,6 +1345,18 @@
           }
         },
         {
+          "nome": "CND FGTS",
+          "orgao": "Caixa Econômica Federal",
+          "vencimento": "2026-12-09",
+          "emissao": "2026-11-10",
+          "arquivo": "CND FGTS 09-12-2026.pdf",
+          "vigencia_dias": 29,
+          "links": {
+            "emitir": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
+            "comprovar": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf"
+          }
+        },
+        {
           "nome": "CND SEFAZ",
           "orgao": "Secretaria de Estado da Fazenda do Amazonas",
           "vencimento": "2026-12-24",
@@ -1374,9 +1398,9 @@
           "nome": "Histórico do Empregador",
           "cnd": "CND FGTS",
           "arquivo": "Histórico do Empregador.pdf",
-          "data": "2026-11-10",
-          "status": "aguardando",
-          "detalhe": "CND vencida — refazer junto com a nova CND",
+          "data": "2026-12-22",
+          "status": "ok",
+          "detalhe": "confere com a CND emitida 04/12/2026",
           "link": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
           "auto": true,
           "prints_falha": [
@@ -1428,5 +1452,5 @@
     }
   ],
   "atualizado": "2026-12-22",
-  "gerado_em": "22/12/2026 13:43"
+  "gerado_em": "22/12/2026 13:48"
 }
