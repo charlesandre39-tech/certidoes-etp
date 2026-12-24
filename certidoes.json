@@ -1067,7 +1067,7 @@
           "arquivo": "ConsultaOptantes.pdf",
           "data": "2026-12-08",
           "status": "ok",
-          "detalhe": "tem 15 dias",
+          "detalhe": "tem 16 dias",
           "link": "https://consopt.www8.receita.fazenda.gov.br/consultaoptantes",
           "auto": true
         }
@@ -1079,24 +1079,6 @@
       "cnpj": "67.740.857/0001-19",
       "certidoes": [
         {
-          "nome": "CND TRABALHISTA",
-          "orgao": "Justiça do Trabalho do Amazonas",
-          "vencimento": "2026-12-29",
-          "emissao": "2026-07-02",
-          "arquivo": "CND TRABALHISTA 29-12-2026-vetra.pdf",
-          "vigencia_dias": 180,
-          "links": {
-            "emitir": "https://www.tst.jus.br/certidao",
-            "comprovar": "https://www.tst.jus.br/certidao"
-          },
-          "auto": {
-            "modo": "auto",
-            "status": "ok",
-            "mensagem": "",
-            "em": ""
-          }
-        },
-        {
           "nome": "CND PREFEITURA",
           "orgao": "Prefeitura Municipal de Manaus",
           "vencimento": "2026-12-29",
@@ -1106,24 +1088,6 @@
           "links": {
             "emitir": "https://semefatende.manaus.am.gov.br/servicoJanela.php?servico=257",
             "comprovar": "https://semefatende.manaus.am.gov.br/servicoJanela.php?servico=1415"
-          },
-          "auto": {
-            "modo": "auto",
-            "status": "ok",
-            "mensagem": "",
-            "em": ""
-          }
-        },
-        {
-          "nome": "CND RECEITA FEDERAL",
-          "orgao": "Receita Federal",
-          "vencimento": "2026-12-29",
-          "emissao": "2026-07-02",
-          "arquivo": "CND RECEITA FEDERAL 29-12-2026-vetra.pdf",
-          "vigencia_dias": 180,
-          "links": {
-            "emitir": "https://servicos.receitafederal.gov.br/servico/certidoes/#/home/cnpj",
-            "comprovar": "https://servicos.receita.fazenda.gov.br/Servicos/certidao/certaut/NIAutentic.asp?origem=pj"
           },
           "auto": {
             "modo": "auto",
@@ -1184,6 +1148,42 @@
             "status": "ok",
             "mensagem": "nova certidão CND SEFAZ 20-01-2027-vetra.pdf (anterior movida para Antigas) (refeita em 21/12)",
             "em": "21/12/2026 01:14"
+          }
+        },
+        {
+          "nome": "CND RECEITA FEDERAL",
+          "orgao": "Receita Federal",
+          "vencimento": "2027-06-22",
+          "emissao": "2026-12-24",
+          "arquivo": "CND RECEITA FEDERAL 22-06-2027-vetra.pdf",
+          "vigencia_dias": 180,
+          "links": {
+            "emitir": "https://servicos.receitafederal.gov.br/servico/certidoes/#/home/cnpj",
+            "comprovar": "https://servicos.receita.fazenda.gov.br/Servicos/certidao/certaut/NIAutentic.asp?origem=pj"
+          },
+          "auto": {
+            "modo": "auto",
+            "status": "ok",
+            "mensagem": "nova certidão CND RECEITA FEDERAL 22-06-2027-vetra.pdf (anterior movida para Antigas)",
+            "em": "24/12/2026 14:39"
+          }
+        },
+        {
+          "nome": "CND TRABALHISTA",
+          "orgao": "Justiça do Trabalho do Amazonas",
+          "vencimento": "2027-06-22",
+          "emissao": "2026-12-24",
+          "arquivo": "CND TRABALHISTA 22-06-2027-vetra.pdf",
+          "vigencia_dias": 180,
+          "links": {
+            "emitir": "https://www.tst.jus.br/certidao",
+            "comprovar": "https://www.tst.jus.br/certidao"
+          },
+          "auto": {
+            "modo": "auto",
+            "status": "ok",
+            "mensagem": "nova certidão CND TRABALHISTA 22-06-2027-vetra.pdf (anterior movida para Antigas)",
+            "em": "24/12/2026 14:39"
           }
         }
       ],
@@ -1383,6 +1383,30 @@
         {
           "nome": "CND TRABALHISTA",
           "orgao": "Justiça do Trabalho do Amazonas",
+          "vencimento": "2026-12-29",
+          "emissao": "2026-07-02",
+          "arquivo": "CND TRABALHISTA 29-12-2026-vetra.pdf",
+          "vigencia_dias": 180,
+          "links": {
+            "emitir": "https://www.tst.jus.br/certidao",
+            "comprovar": "https://www.tst.jus.br/certidao"
+          }
+        },
+        {
+          "nome": "CND RECEITA FEDERAL",
+          "orgao": "Receita Federal",
+          "vencimento": "2026-12-29",
+          "emissao": "2026-07-02",
+          "arquivo": "CND RECEITA FEDERAL 29-12-2026-vetra.pdf",
+          "vigencia_dias": 180,
+          "links": {
+            "emitir": "https://servicos.receitafederal.gov.br/servico/certidoes/#/home/cnpj",
+            "comprovar": "https://servicos.receita.fazenda.gov.br/Servicos/certidao/certaut/NIAutentic.asp?origem=pj"
+          }
+        },
+        {
+          "nome": "CND TRABALHISTA",
+          "orgao": "Justiça do Trabalho do Amazonas",
           "vencimento": "2027-01-12",
           "emissao": "2026-07-16",
           "arquivo": "CND TRABALHISTA 12-01-2027-vetra.pdf",
@@ -1444,13 +1468,13 @@
           "arquivo": "ConsultaOptantes.pdf",
           "data": "2026-12-09",
           "status": "ok",
-          "detalhe": "tem 14 dias",
+          "detalhe": "tem 15 dias",
           "link": "https://consopt.www8.receita.fazenda.gov.br/consultaoptantes",
           "auto": true
         }
       ]
     }
   ],
-  "atualizado": "2026-12-23",
-  "gerado_em": "23/12/2026 08:00"
+  "atualizado": "2026-12-24",
+  "gerado_em": "24/12/2026 14:39"
 }
