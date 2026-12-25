@@ -1067,7 +1067,7 @@
           "arquivo": "ConsultaOptantes.pdf",
           "data": "2026-12-08",
           "status": "ok",
-          "detalhe": "tem 16 dias",
+          "detalhe": "tem 17 dias",
           "link": "https://consopt.www8.receita.fazenda.gov.br/consultaoptantes",
           "auto": true
         }
@@ -1468,13 +1468,13 @@
           "arquivo": "ConsultaOptantes.pdf",
           "data": "2026-12-09",
           "status": "ok",
-          "detalhe": "tem 15 dias",
+          "detalhe": "tem 16 dias",
           "link": "https://consopt.www8.receita.fazenda.gov.br/consultaoptantes",
           "auto": true
         }
       ]
     }
   ],
-  "atualizado": "2026-12-24",
-  "gerado_em": "24/12/2026 14:39"
+  "atualizado": "2026-12-25",
+  "gerado_em": "25/12/2026 11:32"
 }
