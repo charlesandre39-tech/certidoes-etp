@@ -1079,7 +1079,7 @@
           "arquivo": "ConsultaOptantes.pdf",
           "data": "2026-12-08",
           "status": "ok",
-          "detalhe": "tem 21 dias",
+          "detalhe": "tem 22 dias",
           "link": "https://consopt.www8.receita.fazenda.gov.br/consultaoptantes",
           "auto": true
         }
@@ -1103,9 +1103,9 @@
           },
           "auto": {
             "modo": "auto",
-            "status": "ok",
-            "mensagem": "",
-            "em": ""
+            "status": "falha",
+            "mensagem": "Carimbo Verde: certidão sem 'nada consta'/validade reconhecível — conferir manualmente — não tento de novo; emitir manualmente",
+            "em": "30/12/2026 09:32"
           }
         },
         {
@@ -1461,8 +1461,8 @@
           "cnd": "CND PREFEITURA",
           "arquivo": "Validação_Prefeitura.pdf",
           "data": "2026-12-09",
-          "status": "ok",
-          "detalhe": "confere com a CND emitida 02/07/2026",
+          "status": "aguardando",
+          "detalhe": "CND vencida — refazer junto com a nova CND",
           "link": "https://semefatende.manaus.am.gov.br/servicoJanela.php?servico=1415",
           "auto": false
         },
@@ -1492,13 +1492,13 @@
           "arquivo": "ConsultaOptantes.pdf",
           "data": "2026-12-09",
           "status": "ok",
-          "detalhe": "tem 20 dias",
+          "detalhe": "tem 21 dias",
           "link": "https://consopt.www8.receita.fazenda.gov.br/consultaoptantes",
           "auto": true
         }
       ]
     }
   ],
-  "atualizado": "2026-12-29",
-  "gerado_em": "29/12/2026 17:03"
+  "atualizado": "2026-12-30",
+  "gerado_em": "30/12/2026 09:32"
 }
